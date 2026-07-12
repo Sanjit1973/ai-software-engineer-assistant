@@ -2,7 +2,7 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import aiRoutes from "./routes/aiRoutes.js";
-import connectDB from "./config/db.js";
+import connectDB from "./Config/db.js";
 
 dotenv.config();
 connectDB();
