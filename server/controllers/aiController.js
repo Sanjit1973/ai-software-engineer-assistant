@@ -45,7 +45,7 @@
 
 
 import { askAI } from "../services/openRouterService.js";
-import Chat from "../models/Chat.js";
+import chat from "../models/chat.js";
 
 export const chatWithAI = async (req, res) => {
   try {
